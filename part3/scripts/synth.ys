@@ -1,0 +1,4 @@
+read_verilog -sv rtl/book_side.sv rtl/order_table.sv rtl/order_book.sv rtl/order_book_engine.sv
+hierarchy -top order_book_engine
+synth_xilinx -family xc7 -top order_book_engine -flatten
+tee -o sim/synth_stat.txt stat

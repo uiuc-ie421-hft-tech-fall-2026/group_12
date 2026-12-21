@@ -1,0 +1,16 @@
+[ 0] CAUGHT   asks sorted the wrong way  (book_side.sv; ran directed)
+[ 1] CAUGHT   bids compared unsigned  (book_side.sv; ran directed)
+[ 2] CAUGHT   level count not decremented  (order_book.sv; ran directed)
+[ 3] CAUGHT   change quantity delta reversed  (order_book.sv; ran directed)
+[ 4] CAUGHT   delete trusts event price  (order_book.sv; ran directed)
+[ 5] CAUGHT   stale boundary off by one (seq == S applied)  (order_book.sv; ran property)
+[ 6] CAUGHT   snapshot END does not stamp last_seq  (order_book.sv; ran property,recovery)
+[ 7] CAUGHT   hash chain unlink loses successor  (order_table.sv; ran random)
+[ 8] CAUGHT   free list link broken  (order_table.sv; ran random)
+[ 9] CAUGHT   hash insert forgets old chain head  (order_table.sv; ran random)
+[10] CAUGHT   old active book stays 'valid' after switch  (order_book_engine.sv; ran recovery)
+[11] CAUGHT   switch does not wait for books to drain  (order_book_engine.sv; ran recovery,handshake)
+[12] CAUGHT   shared level adder subtracts instead of adds  (book_side.sv; ran directed)
+[13] CAUGHT   unknown change creates the order  (order_book.sv; ran directed)
+
+14 of 14 mutants caught

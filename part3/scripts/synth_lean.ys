@@ -1,0 +1,5 @@
+read_verilog -sv rtl/book_side.sv rtl/order_table.sv rtl/order_book.sv rtl/order_book_engine.sv
+chparam -set LEVELS 20 -set PW 48 -set QW 32 -set CW 12 order_book_engine
+hierarchy -top order_book_engine
+synth_xilinx -family xc7 -top order_book_engine -flatten
+tee -o sim/synth_lean_stat.txt stat

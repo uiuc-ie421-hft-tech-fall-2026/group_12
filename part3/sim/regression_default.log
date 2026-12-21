@@ -1,0 +1,19 @@
+== dataset
+  dataset: 507 (case, instrument) runs in 172s
+   dataset: 509 passed, 0 failed  (172s)
+== directed
+   directed: 20 passed, 0 failed  (2s)
+== random
+   random: 120 passed, 0 failed  (72s)
+== property
+  property/stress: 7 snapshot points x 2 modes
+  property/stress502: 7 snapshot points x 2 modes
+  property/random_seed_007: 7 snapshot points x 2 modes
+  property/random_seed_033: 7 snapshot points x 2 modes
+   property: 60 passed, 0 failed  (81s)
+== recovery
+   recovery: 7 passed, 0 failed  (12s)
+== handshake
+   handshake: 7 passed, 0 failed  (7s)
+
+TOTAL: 723 passed, 0 failed
